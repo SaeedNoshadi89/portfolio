@@ -1,0 +1,20 @@
+.footer { padding: 36px 0 44px; font-size: 13.5px; color: var(--dim); }
+.inner { display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+.links { display: flex; gap: 28px; flex-wrap: wrap; }
+.links a:hover,
+.top:hover { color: var(--cyan); }
+.top { display: inline-flex; align-items: center; gap: 10px; color: var(--text); }
+.topIcon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1px solid var(--line-hi);
+  color: var(--cyan);
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.3);
+}
+
+@media (max-width: 600px) {
+  .inner { flex-direction: column; align-items: flex-start; }
+}

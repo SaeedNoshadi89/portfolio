@@ -1,0 +1,47 @@
+.cta {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 40px;
+  padding: 30px 32px;
+  border-radius: 20px;
+}
+.heading { padding-right: 40px; border-right: 1px solid var(--line); }
+.kicker { font-size: 17px; font-weight: 600; }
+.title {
+  margin-top: 4px;
+  font-size: clamp(26px, 2.6vw, 32px);
+  font-weight: 800;
+  color: var(--cyan);
+  text-shadow: 0 0 24px rgba(34, 211, 238, 0.45);
+  white-space: nowrap;
+}
+.text { color: var(--dim); font-size: 14.5px; max-width: 440px; }
+
+/* Cards wrap to a new row before they get too narrow for the email address. */
+.channels { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 16px; margin-top: 16px; }
+.channel {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 14px;
+  height: 100%;
+  padding: 18px 20px;
+  color: var(--dim);
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.channel:hover { border-color: var(--line-hi); box-shadow: 0 0 26px -6px rgba(34, 211, 238, 0.45); color: var(--cyan); }
+.icon { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; color: var(--cyan); background: rgba(34, 211, 238, 0.08); border: 1px solid var(--line); }
+.label { display: block; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.value { display: block; color: var(--text); font-weight: 600; font-size: 14.5px; overflow-wrap: anywhere; }
+
+@media (max-width: 1100px) {
+  .cta { grid-template-columns: 1fr; gap: 18px; }
+  .heading { border-right: 0; padding-right: 0; }
+  .button { justify-self: start; }
+}
+
+@media (max-width: 600px) {
+  .cta { padding: 24px 20px; }
+  .title { white-space: normal; }
+}

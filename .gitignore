@@ -1,0 +1,16 @@
+# dependencies and build output
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# secrets and account-specific settings (never commit)
+.env*
+.vercel
+
+# local editor / tooling settings
+.claude
+
+# course submission zip
+submission

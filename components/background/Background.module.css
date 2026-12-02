@@ -1,0 +1,20 @@
+.glow {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 50% 40% at 70% 18%, rgba(34, 211, 238, 0.16), transparent 70%),
+    radial-gradient(ellipse 40% 40% at 10% 60%, rgba(14, 116, 144, 0.18), transparent 70%),
+    radial-gradient(ellipse 60% 40% at 50% 110%, rgba(34, 211, 238, 0.12), transparent 70%),
+    var(--bg);
+}
+
+.dots {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  /* Fade the dots toward the edges so the page centre stays calm. */
+  mask-image: radial-gradient(ellipse 90% 85% at 50% 45%, #000 45%, transparent 100%);
+}
