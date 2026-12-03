@@ -42,7 +42,13 @@ export type Profile = {
   role: string;
   focus: string[];
   location: string;
-  availability: string;
+  /** What kind of work I'm open to, shown as two groups in the hero. */
+  availability: {
+    /** e.g. Full-time, Part-time, Freelance */
+    employment: string[];
+    /** e.g. Remote, Open to relocation */
+    workplace: string[];
+  };
   /** Short introduction used in the hero and in the page description. */
   intro: string;
   /** Path to the portrait in /public, with its pixel size. */

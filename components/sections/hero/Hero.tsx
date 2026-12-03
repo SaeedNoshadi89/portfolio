@@ -18,9 +18,26 @@ export default function Hero() {
       <div className="container">
         <div className={`glass ${styles.card}`}>
           <div className={styles.copy}>
-            <p className={`chip ${styles.availability}`}>
-              <Spark /> {profile.availability}
+            <p className="chip">
+              <Spark /> {copy.availableLabel}
             </p>
+            <dl className={styles.availability}>
+              {[
+                { label: copy.employmentLabel, items: profile.availability.employment },
+                { label: copy.workplaceLabel, items: profile.availability.workplace },
+              ].map((group) => (
+                <div key={group.label} className={styles.availRow}>
+                  <dt>{group.label}</dt>
+                  <dd>
+                    <ul>
+                      {group.items.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  </dd>
+                </div>
+              ))}
+            </dl>
             <h1 className={styles.title}>
               <span className={styles.hi}>{copy.greeting}</span>
               <span className={styles.name}>

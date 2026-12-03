@@ -14,6 +14,9 @@ export type SectionId = (typeof navSections)[number]["id"];
 
 export const sections = {
   hero: {
+    availableLabel: "Available for work",
+    employmentLabel: "Employment",
+    workplaceLabel: "Work",
     greeting: "Hi, I'm",
     primaryCta: "View My Work",
     cvCta: "Download CV",
@@ -54,7 +57,7 @@ export const sections = {
     kicker: "Let's build something",
     title: "Amazing together",
     emoji: "👋",
-    text: "I'm available for freelance projects and full-time remote roles, and I'm open to relocating for the right team: AI agents, agentic AI and multi-agent systems, RAG systems, AI workflow automation, or bringing AI into a mobile product.",
+    text: "I'm available for full-time, part-time and freelance work, remote or with relocation for the right team: AI agents, agentic AI and multi-agent systems, RAG systems, AI workflow automation, or bringing AI into a mobile product.",
     cta: "Get In Touch",
     navCta: "Let's Talk",
   },

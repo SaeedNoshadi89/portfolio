@@ -43,7 +43,7 @@ export default async function Image() {
               textTransform: "uppercase",
             }}
           >
-            {profile.availability}
+            {[...profile.availability.employment, ...profile.availability.workplace].join("  ·  ")}
           </div>
           <div style={{ marginTop: 34, fontSize: 40, color: "#b8c7cd" }}>Hi, I&apos;m</div>
           <div style={{ fontSize: 84, fontWeight: 800, color: "#22d3ee", lineHeight: 1.05 }}>{profile.name}</div>
