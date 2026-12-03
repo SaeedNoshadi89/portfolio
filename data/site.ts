@@ -54,7 +54,7 @@ export const sections = {
     kicker: "Let's build something",
     title: "Amazing together",
     emoji: "👋",
-    text: "I'm available for freelance projects and full-time remote roles: AI agents, agentic AI and multi-agent systems, RAG systems, AI workflow automation, or bringing AI into a mobile product.",
+    text: "I'm available for freelance projects and full-time remote roles, and I'm open to relocating for the right team: AI agents, agentic AI and multi-agent systems, RAG systems, AI workflow automation, or bringing AI into a mobile product.",
     cta: "Get In Touch",
     navCta: "Let's Talk",
   },

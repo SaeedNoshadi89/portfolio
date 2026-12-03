@@ -7,7 +7,7 @@ export const profile: Profile = {
   role: "Senior Software Engineer | AI Engineering",
   focus: ["LLM Agents", "RAG", "Evaluation", "Multi-Agent Systems", "Mobile", "Full-Stack"],
   location: "Dubai, United Arab Emirates",
-  availability: "Available for freelance & remote roles",
+  availability: "Open to freelance, remote & relocation",
   intro:
     "I build agentic AI systems that hold up in production: LLM agents, RAG and the evals that make them safe to ship, backed by 8+ years of shipping mobile apps used by millions.",
   photo: { src: "/saeed.webp", width: 1086, height: 1448 },
