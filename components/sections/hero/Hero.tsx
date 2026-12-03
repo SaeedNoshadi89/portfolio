@@ -18,7 +18,7 @@ export default function Hero() {
       <div className="container">
         <div className={`glass ${styles.card}`}>
           <div className={styles.copy}>
-            <p className="chip">
+            <p className={`chip ${styles.availability}`}>
               <Spark /> {profile.availability}
             </p>
             <h1 className={styles.title}>
